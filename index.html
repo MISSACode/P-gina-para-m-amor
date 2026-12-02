@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un mes más juntos 💗</title>
+    <link rel="stylesheet" href="amol.css">
+</head>
+
+<body>
+    <div class="corazones">
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+    </div>
+
+    <header class="encabezado">
+        <div class="carrusel">
+            <img src="foto1.jpg" alt="Nosotros">
+            <img src="foto2.jpg" alt="Nosotros">
+            <img src="foto3.jpg" alt="Nosotros">
+        </div>
+
+        <div class="textitoheader">
+            <h1>Un mes más juntos 💗</h1>
+            <p>Estar a tu lado hace latir mi corazón.</p>
+        </div>
+    </header>
+  <div class="reproductor">
+    <audio id="musica" loop>
+        <source src="rolita.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="botonMusica" onclick="controlarMusica()">
+        Click para poner musiquita
+    </button>
+  </div>
+
+  <section class="frasesita">
+    <p>
+        Eres la chica más extraordinaria, clara como una nota musical
+        y sincera como una melodía, eres la música que suena en mi
+        cabeza desde que nos conocemos.
+    </p>
+  </section>
+    <main>
+        <section class="bienvenida">
+            <div class="texto">
+
+                <h2>Lo bonito de este mes 💗</h2>
+
+                <p>
+                    La verdad me la he pasado muy bonito este mes, todo es bonito a tu lado, cada día te ves
+                    demasiado bella, para mí que haces magia porque si no no me puedo explicar cómo puedes ser
+                    tan bella siempre, con o sin maquillaje te ves preciosa. Hemos seguido compartiendo mucho
+                    tiempo juntos y me alegra mucho eso, cantar All I Want for Christmas Is You fue muy bello,
+                    cada día poder abrazarte y darte besitos es algo que quiero que siga siempre, amo que me
+                    mandes las fotitos que te gusten, siempre te ves hermosa 💗
+                </p>
+
+                <img class="foto-mes" src="fotitomes.jpg" alt="Un recuerdo de este mes">
+
+                <h2>El día que sentí como un sueño 💗</h2>
+
+                <p>
+                    El día que fui a tu casita nos la pasamos
+                    muy bien riendo y jugando, comiendo las hamburguesas
+                    que me hiciste, que por cierto amor quedaron muy ricas.
+
+                    Me gusta mucho verte reir cuando te hago cosquillas
+                    no tienes idea lo bonito que fue cuando te acostaste en mi pechito
+                    te veïas muy dulce.
+
+                    Estaba tan cómodo que podría haberme quedado dormido
+                    cuando estábamos acurrucados, estaba tan cómodo que no
+                    me quería ir, quisiera haberme quedado ahí y haberme dormido
+                    por lo cómodo y tranquilo que me haces sentir, fue hermoso el día,
+                    es maravilloso pasar tiempo a tu lado.
+
+                    No tengo palabras para explicar cuánto te amo,
+                    mi reina.
+
+                    En serio me siento tan afortunado de compartir
+                    nuestras vidas, corazón. Estoy tan agradecido
+                    por la bendición que fue que llegaras a mi vida.
+                </p>
+
+                <img class="foto-sabado" src="fotosabado.jpg" alt="Nuestro sábado juntos">
+
+            </div>
+        </section>
+
+        <section class="final">
+            <h2>Sigamos compartiendo más momentos💗</h2>
+
+            <p>
+                Deseo poder pasar más tiempo a tu lado, mi niña de ojos hermosos,
+                poder seguir creando recuerdos y pasar más momentos juntos.
+                Quiero pasar contigo cada día y disfrutar cada momento a tu lado,
+                porque no hay nada más bonito que estar contigo 💗
+            </p>
+
+            <div class="corazon-final">♥</div>
+            <img class="foto-final" src="chilemorron.webp" alt="chilemorron">
+        </section>
+    </main>
+
+  <script>
+const musica = document.getElementById("musica");
+const boton = document.getElementById("botonMusica");
+
+function controlarMusica() {
+    if (musica.paused) {
+        musica.play();
+        boton.textContent = "Pausar cancion";
+    } else {
+        musica.pause();
+        boton.textContent = "Reproducir música";
+    }
+}
+  </script>
+</body>
+</html>

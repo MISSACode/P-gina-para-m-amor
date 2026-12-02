@@ -1,0 +1,471 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #344239;
+    background: #fffdfb;
+    overflow-x: hidden;
+}
+
+.encabezado {
+    position: relative;
+    min-height: 450px;
+    height: 75vh;
+    max-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background: #174d38;
+}
+
+.carrusel {
+    position: absolute;
+    inset: 0;
+}
+
+.carrusel img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: cambiarFoto 15s infinite;
+}
+
+.carrusel img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.carrusel img:nth-child(2) {
+    animation-delay: 5s;
+}
+
+.carrusel img:nth-child(3) {
+    animation-delay: 10s;
+}
+
+.encabezado::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(20, 30, 24, 0.55),
+        rgba(91, 15, 29, 0.45)
+    );
+}
+
+.carrusel img:nth-child(1) {
+    object-position: center;
+}
+
+.carrusel img:nth-child(2) {
+    object-position: center 30%;
+}
+
+.carrusel img:nth-child(3) {
+    object-position: center 20%;
+}
+.textitoheader {
+    position: relative;
+    z-index: 2;
+    padding: 25px;
+    color: white;
+}
+
+.textitoheader h1 {
+    font-size: clamp(34px, 7vw, 60px);
+    font-weight: normal;
+    color: #fff5e8;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+    margin-bottom: 18px;
+}
+
+.textitoheader p {
+    font-size: clamp(16px, 3vw, 22px);
+    color: #ffffff;
+    font-style: italic;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes cambiarFoto {
+    0% {
+        opacity: 0;
+    }
+    8% {
+        opacity: 1;
+    }
+    33% {
+        opacity: 1;
+    }
+    41% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 55px 15px 80px;
+}
+
+.bienvenida {
+    width: 92%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid #ead9c5;
+    border-radius: 25px;
+    box-shadow:
+        0 10px 30px rgba(23, 77, 56, 0.08),
+        0 3px 12px rgba(181, 43, 58, 0.06);
+}
+
+.texto {
+    width: 100%;
+    text-align: center;
+}
+
+.texto h2 {
+    font-size: clamp(23px, 4vw, 33px);
+    font-weight: normal;
+    color: #b52b3a;
+    margin: 25px 0;
+}
+
+.texto p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #46564b;
+    text-align: center;
+    white-space: pre-line;
+}
+
+.foto-mes,
+.foto-sabado {
+    display: block;
+    height: auto;
+    padding: 8px;
+    background: white;
+    box-shadow: 0 7px 22px rgba(23, 77, 56, 0.13);
+    transition: transform 0.3s ease;
+}
+
+.foto-mes {
+    width: 85%;
+    max-width: 350px;
+    margin: 30px auto 60px;
+    border: 2px solid #d8b56d;
+    border-radius: 15px;
+}
+
+.foto-sabado {
+    width: 90%;
+    max-width: 420px;
+    margin: 35px auto 15px;
+    border: 3px solid #b52b3a;
+    border-radius: 20px;
+}
+
+.foto-mes:hover,
+.foto-sabado:hover {
+    transform: scale(1.025);
+}
+
+.final {
+    position: relative;
+    width: 92%;
+    max-width: 850px;
+    margin: 65px auto 0;
+    padding: 55px 40px 45px;
+    text-align: center;
+    background:
+        radial-gradient(circle at top left, #fff0f0, transparent 55%),
+        radial-gradient(circle at bottom right, #eaf3eb, transparent 55%),
+        #ffffff;
+    border: 2px solid #d8b56d;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(181, 43, 58, 0.09);
+}
+
+.final::before,
+.final::after {
+    content: "✦";
+    position: absolute;
+    color: #d8b56d;
+    font-size: 25px;
+}
+
+.final::before {
+    top: 18px;
+    left: 22px;
+}
+
+.final::after {
+    bottom: 18px;
+    right: 22px;
+}
+
+.final h2 {
+    color: #b52b3a;
+    font-size: clamp(25px, 4vw, 36px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.final p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #46564b;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.corazon-final {
+    color: #bd3049;
+    font-size: 43px;
+    margin-top: 25px;
+    animation: latido 1.5s ease-in-out infinite;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+.foto-final {
+    display: block;
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+    margin: 30px auto 0;
+    padding: 9px;
+    background: white;
+    border: 3px solid #d8b56d;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(181, 43, 58, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.foto-final:hover {
+    transform: scale(1.03);
+}
+
+.corazones {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.corazones span {
+    position: absolute;
+    bottom: -40px;
+    color: #c52e4b;
+    opacity: 0;
+    font-size: 22px;
+    animation: flotar 12s linear infinite;
+}
+
+.corazones span:nth-child(1) {
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.corazones span:nth-child(2) {
+    left: 22%;
+    color: #e8a6b5;
+    animation-delay: 3s;
+}
+
+.corazones span:nth-child(3) {
+    left: 38%;
+    animation-delay: 6s;
+}
+
+.corazones span:nth-child(4) {
+    left: 55%;
+    color: #d8b56d;
+    animation-delay: 1s;
+}
+
+.corazones span:nth-child(5) {
+    left: 70%;
+    animation-delay: 5s;
+}
+
+.corazones span:nth-child(6) {
+    left: 85%;
+    color: #e8a6b5;
+    animation-delay: 8s;
+}
+
+.corazones span:nth-child(7) {
+    left: 95%;
+    animation-delay: 4s;
+}
+
+.corazones span:nth-child(8) {
+    left: 48%;
+    color: #d8b56d;
+    animation-delay: 9s;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.5;
+    }
+    85% {
+        opacity: 0.4;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+    }
+}
+
+header {
+    position: relative;
+    z-index: 1;
+}
+
+.reproductor {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+#botonMusica {
+    padding: 13px 28px;
+    border: 2px solid #d8b56d;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #b52b3a, #d94b63);
+    color: white;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(181, 43, 58, 0.2);
+    transition: 0.3s;
+}
+
+#botonMusica:hover {
+    transform: scale(1.05);
+    background: #174d38;
+}
+
+@media (max-width: 650px) {
+    .encabezado {
+        min-height: 400px;
+        height: 65vh;
+    }
+
+    main {
+        padding: 30px 10px 55px;
+    }
+
+    .bienvenida {
+        width: 95%;
+        padding: 28px 18px;
+        border-radius: 20px;
+    }
+
+    .texto h2 {
+        font-size: 25px;
+        margin: 25px 0 20px;
+    }
+
+    .texto p {
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .foto-mes {
+        width: 90%;
+        max-width: 300px;
+        margin: 25px auto 45px;
+    }
+
+    .foto-sabado {
+        width: 95%;
+        max-width: 340px;
+        margin: 25px auto 10px;
+    }
+
+    .final {
+        width: 95%;
+        padding: 45px 22px 38px;
+        margin-top: 45px;
+        border-radius: 20px;
+    }
+
+    .final p {
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .foto-final {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+.frasesita {
+    max-width: 850px;
+    margin: 35px auto 50px;
+    padding: 30px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff8f0, #ffe8ed);
+    border: 2px solid #d8b56d;
+    border-radius: 25px;
+    box-shadow: 0 6px 20px rgba(181, 43, 58, 0.13);
+}
+
+.frasesita p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    line-height: 1.8;
+    font-style: italic;
+    color: #9f3047;
+}
+
+@media (max-width: 600px) {
+    .frasesita {
+        margin: 30px 18px 40px;
+        padding: 23px 18px;
+    }
+
+    .frasesita p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
